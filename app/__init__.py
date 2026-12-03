@@ -1,0 +1,1 @@
+# makes python knows app folder as a package

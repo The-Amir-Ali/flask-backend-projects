@@ -1,0 +1,86 @@
+.signup-form {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+
+#username-inp,
+.password-inp-cont #password-inp {
+  border: 1px solid black;
+  height: 1.2rem;
+  border-radius: 2px;
+  width: fit-content;
+  padding: 0.8rem 0.2rem;
+}
+
+#username-inp {
+  scale: 1.5;
+  transform-origin: center center;
+}
+
+.cont {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.password-inp-cont {
+  position: relative;
+  width: fit-content;
+  height: fit-content;
+  scale: 1.5;
+  transform-origin: center center;
+  border: 1px solid transparent;
+  border-radius: 3px;
+}
+
+.password-inp-cont .eye-btn {
+  font-size: 1.1rem;
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 100%;
+  display: flex;
+  padding-inline: 0.1rem;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border: 1px solid black;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.password-inp-cont .eye-btn:hover {
+  background-color: rgb(233, 233, 233);
+}
+
+.password-inp-cont .eye-btn:active {
+  background-color: rgb(216, 216, 216);
+}
+
+.submit-btn {
+  width: fit-content;
+  font-size: 1.1rem;
+  padding: 0.5rem 5rem;
+  margin-block-start: 1rem;
+  cursor: pointer;
+  border: 1px solid black;
+  background-color: whitesmoke;
+}
+.submit-btn:hover {
+  background-color: rgb(227, 227, 227);
+}
+
+.username-inp-cont {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
