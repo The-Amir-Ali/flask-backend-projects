@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/upload.css') }}"
+    />
+    <title>Upload your file!</title>
+  </head>
+  <body>
+    <h1 class="title">UPLOAD YOUR FILE!</h1>
+    <form
+      action="{{ url_for('main.uploads') }}"
+      method="post"
+      class="form"
+      enctype="multipart/form-data"
+    >
+      <input type="file" name="file" id="file-inp" />
+      <button class="submit-btn">POST YOUR FILE!</button>
+    </form>
+    {% if error %}
+    <p>{{ error }}</p>
+    {% endif %}
+    <a href="{{ url_for('main.index') }}" class="back">← back</a>
+  </body>
+</html>

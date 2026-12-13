@@ -3,3 +3,14 @@
   margin: 0;
   box-sizing: border-box;
 }
+
+@font-face {
+  font-family: Manrope;
+  src: url('../assets/fonts/Manrope-Regular.ttf');
+}
+
+body {
+  font-family: Manrope;
+  letter-spacing: 1.5px;
+  word-spacing: 4px;
+}

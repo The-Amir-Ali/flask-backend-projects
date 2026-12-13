@@ -1,0 +1,41 @@
+.title {
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  margin: 2rem auto 1rem auto;
+  gap: 4rem;
+}
+
+#file-inp {
+  scale: 1.5;
+  transform-origin: top left;
+  display: block;
+  cursor: pointer;
+}
+#file-inp::file-selector-button {
+  cursor: pointer;
+}
+
+.submit-btn {
+  padding: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back {
+  position: absolute;
+  inset-block-start: 1rem;
+  inset-inline-start: 0.8rem;
+  cursor: pointer;
+  background-color: white;
+  border: 1px solid black;
+  padding: 0.2rem 0.5rem;
+  text-decoration: none;
+}
+.back:hover {
+  background-color: whitesmoke;
+}

@@ -3,59 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
     <link
       rel="stylesheet"
-      href="{{url_for('static', filename='css/reset.css')}}"
+      href="{{ url_for('static', filename='css/reset.css') }}"
     />
     <link
       rel="stylesheet"
-      href="{{url_for('static', filename='css/styles.css')}}"
+      href="{{ url_for('static', filename='css/styles.css') }}"
     />
+    <title>home</title>
   </head>
   <body>
-    <form
-      action="{{url_for('main.get_form_data')}}"
-      method="post"
-      class="signup-form"
+    <h1 class="title">FILE STORAGE</h1>
+    <a class="upload-page-link" href="{{ url_for('main.uploads') }}"
+      >GO TO UPLOADS</a
     >
-      <div class="username-inp-cont">
-        <input
-          type="text"
-          name="username"
-          id="username-inp"
-          placeholder="Username..."
-          value="{{ uninp_value | default('') }}"
-        />
-        {% with messages = get_flashed_messages(with_categories=true) %} {% for
-        category, message in messages %} {% if category == 'usernameerror' %}
-        <p class="{{ category }}">{{ message }}</p>
-        {% endif %} {% endfor %} {% endwith %}
-      </div>
-
-      <div class="cont">
-        <div class="password-inp-cont">
-          <input
-            type="password"
-            name="password"
-            id="password-inp"
-            placeholder="Password..."
-          />
-          <button class="eye-btn on" type="button">👁</button>
-        </div>
-        {% with messages = get_flashed_messages(with_categories=true) %} {% for
-        category, message in messages %} {% if category == 'passerror' %}
-        <p class="{{ category }}">{{ message }}</p>
-        {% endif %} {% endfor %} {% endwith %}
-      </div>
-      <button class="submit-btn">Submit</button>
-    </form>
-    <script>
-      const checkUsernameURL = new URL(
-        {{ url_for('main.check_username') | tojson }},
-        window.location.origin
-      ).href;
-    </script>
     <script src="{{ url_for('static', filename='js/main.js') }}"></script>
   </body>
 </html>
